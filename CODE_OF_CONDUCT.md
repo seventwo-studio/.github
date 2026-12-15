@@ -59,8 +59,10 @@ representative at an online or offline event.
 ## Enforcement
 
 Instances of abusive, harassing, or otherwise unacceptable behavior may be
-reported to the community leaders responsible for enforcement at
-support@onezero.company.
+reported to the community leaders responsible for enforcement in private,
+through a private report on the repository concerned (its **Security** tab,
+**Report a vulnerability**), or to GitHub with the report option on the content
+or the profile concerned.
 All complaints will be reviewed and investigated promptly and fairly.
 
 All community leaders are obligated to respect the privacy and security of the
