@@ -1,16 +1,24 @@
-# OneZero Support
+# Support
 
-### New Features & Bugs
-When reporting a bug or suggesting a new feature to one of our projects, make sure to open an issue on that repository. There are templates provided to help you file a bug report or a feature request correctly.
-> Before opening an issue, please make sure to read our [contributing guideline](https://github.com/onezerocompany/.github/blob/main/CONTRIBUTING.md).
+## Bugs and feature requests
 
-### For our open-source packages & frameworks:
-When trying to get help for one of our repositories, please look at the 'Discussions' tab on that repository. That is where the community of a repository chats about anything related to the project. There you most likely will find one of the project maintainers or someone from the community that can answer your question.
+Open an issue on the repository concerned, after searching the existing ones.
+Some repositories take no public issues; their README or support page says how
+to reach the maintainers instead. Please read the
+[contributing guideline](https://github.com/seventwo-studio/.github/blob/main/CONTRIBUTING.md)
+first.
 
-### For our apps
-In case you are using one of our apps from the App Store or Google Play Store, most likely, the app has a dedicated button for support within its settings page. If for some reason, that does not work, you can always reach us at the following socials: 
+## Questions
 
-- Email -> [code-support@onezero.company](mailto:code-support@onezero.company)
-- Twitter ->[@onezerocompany](https://twitter.com/onezerocompany)
-- Facebook -> [@onezerocompany](https://www.facebook.com/onezerocompany)
-- LinkedIn -> [company/onezerocompany](https://www.linkedin.com/company/onezerocompany)
+Each repository's README says where its documentation lives. Where a repository
+has a **Discussions** tab, ask there; otherwise open an issue.
+
+## Security problems
+
+Do not report these in public. Follow the
+[security policy](https://github.com/seventwo-studio/.github/blob/main/SECURITY.md).
+
+## Apps
+
+For an app installed from the App Store or Google Play, use the support option
+inside the app.

@@ -1,4 +1,4 @@
-# Contributing to OneZero projects
+# Contributing to SevenTwo Studio projects
 
 First of all, thank you for considering a contribution to one of our open-source projects. All the other users of these projects greatly appreciate people like you who keep our projects in tip-top shape.
 
@@ -6,13 +6,13 @@ Reading and following these guidelines will help us make the contribution proces
 
 ## Code of Conduct
 
-We take our open source community seriously and hold ourselves and other contributors to high standards of communication. By participating and contributing to this project, you agree to uphold our [Code of Conduct](https://github.com/onezerocompany/.github/blob/main/CODE_OF_CONDUCT.md).
+We take our open source community seriously and hold ourselves and other contributors to high standards of communication. By participating and contributing to this project, you agree to uphold our [Code of Conduct](https://github.com/seventwo-studio/.github/blob/main/CODE_OF_CONDUCT.md).
 
 ## Getting Started
 
 Contributions are made to this repo via Issues and Pull Requests (PRs). A few general guidelines that cover both:
 
-- To report security vulnerabilities, please email us at [security@onezero.copmany](mailto:security@onezero.company)
+- To report security vulnerabilities, follow the [security policy](https://github.com/seventwo-studio/.github/blob/main/SECURITY.md) and do not open a public issue.
 - Search for existing Issues and PRs before creating your own.
 - We work hard to makes sure issues are taken care of promptly; depending on the impact, it could take a while to investigate the root cause. A friendly ping in the comment thread to the submitter or a contributor can help draw attention if your issue is blocking.
 
@@ -46,4 +46,4 @@ In general, we follow the [“fork-and-pull” Git workflow](https://github.com/
 
 ## Getting Help
 
-In case you need to get support regarding a project of ours, please consult our support document. Which can be found [here](https://github.com/onezerocompany/.github/blob/main/SUPPORT.md)
+In case you need to get support regarding a project of ours, please consult our support document. Which can be found [here](https://github.com/seventwo-studio/.github/blob/main/SUPPORT.md)
